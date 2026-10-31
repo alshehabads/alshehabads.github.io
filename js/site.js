@@ -21,6 +21,8 @@
   let swapToken = 0;
   let openTimeout = null;
   let revealObserver = null;
+  // Browser history: one Back press closes the currently open folder.
+  const GALLERY_HISTORY_KEY = '__shehabOpenFolder';
 
   byId('categoryTotal').textContent = categories.length;
   byId('year').textContent = new Date().getFullYear();
@@ -126,7 +128,7 @@
     preloaded.src = photo.src;
   }
 
-  function openCategory(id, card) {
+  function openCategory(id, card, fromHistory = false) {
     const category = categories.find(item => item.id === id);
     if (!category) return;
     previousFocus = document.activeElement;
@@ -149,9 +151,19 @@
     overlay.setAttribute('aria-hidden', 'false');
     overlay.classList.add('open');
     byId('closeGallery').focus({preventScroll: true});
+    // Give the gallery its own history entry so Android/iPhone Back stays on this site.
+    // Changing photos never adds entries: one Back always closes the whole folder.
+    if (!fromHistory) {
+      try {
+        const state = (history.state && typeof history.state === 'object') ? history.state : {};
+        history.pushState({...state, [GALLERY_HISTORY_KEY]: category.id}, '', location.href);
+      } catch (error) {
+        // The close button continues to work even if browser history is restricted.
+      }
+    }
   }
 
-  function closeCategory() {
+  function closeCategory(fromHistory = false) {
     clearTimeout(openTimeout);
     swapToken++;
     overlay.classList.remove('open');
@@ -161,6 +173,11 @@
     clearPhotoEffects();
     grid.querySelectorAll('.is-opening').forEach(card => card.classList.remove('is-opening'));
     if (previousFocus && document.contains(previousFocus)) previousFocus.focus({preventScroll: true});
+    // Closing with the on-screen button must also remove the gallery history entry.
+    // Otherwise the *next* Back press would encounter an invisible modal entry.
+    if (!fromHistory && history.state && history.state[GALLERY_HISTORY_KEY]) {
+      history.back();
+    }
   }
 
   function next(step) {
@@ -182,8 +199,22 @@
   });
   byId('prevImage').addEventListener('click', () => next(-1));
   byId('nextImage').addEventListener('click', () => next(1));
-  byId('closeGallery').addEventListener('click', closeCategory);
-  overlay.querySelector('.gallery-backdrop').addEventListener('click', closeCategory);
+  byId('closeGallery').addEventListener('click', () => closeCategory());
+  overlay.querySelector('.gallery-backdrop').addEventListener('click', () => closeCategory());
+
+  // Hardware/gesture Back on mobile: close gallery instead of leaving the site.
+  // Forward can re-open the folder that the user was viewing.
+  window.addEventListener('popstate', event => {
+    const folderId = event.state && event.state[GALLERY_HISTORY_KEY];
+    const validFolder = folderId && categories.some(item => item.id === folderId);
+    if (validFolder) {
+      if (activeCategory && activeCategory.id === folderId) return;
+      if (activeCategory) closeCategory(true);
+      openCategory(folderId, null, true);
+    } else if (activeCategory) {
+      closeCategory(true);
+    }
+  });
 
   document.addEventListener('keydown', event => {
     if (!activeCategory) return;
@@ -246,4 +277,9 @@
   setupFilters();
   renderFolders();
   reveal();
+  // If the user refreshes while the folder history entry is active, restore it.
+  const restored = history.state && history.state[GALLERY_HISTORY_KEY];
+  if (restored && categories.some(item => item.id === restored)) {
+    openCategory(restored, null, true);
+  }
 })();
