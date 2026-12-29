@@ -1,119 +1,229 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#080808">
-  <meta name="description" content="الشهاب للدعاية والإعلان: طباعة، باكيجنج، دروع، ملابس دعائية، استيكرات، أعلام، وواجهات كلادينج بأفضل سعر وأعلى جودة.">
-  <title>الشهاب للدعاية والإعلان | معرض أعمالنا</title>
-  <link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/site.css">
-  <script defer src="js/catalog.js"></script>
-  <script defer src="js/site.js?v=10"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الشهاب للدعاية والإعلان</title>
+<meta name="claude:search" content="Arabic right-to-left portfolio website for Al-Shehab, an advertising and printing shop. Black outer-space look with glass panels: a gold star circles a raised 3D logo and docks into it, a shop sign switches on and off, a printed box folds in 3D, and feather flags sway. One scrolling showcase: a pop-up exhibition stand assembles in 3D, then boxes, flags, storefronts, prints, clothing and awards. Also: company profile, showcase site.">
+<meta name="description" content="الشهاب للدعاية والإعلان: واجهات ولافتات مضيئة، باكيجنج، دروع، ملابس بالتطريز والطباعة، مطبوعات وأعلام.">
+<meta name="theme-color" content="#000000">
+<meta property="og:title" content="الشهاب للدعاية والإعلان">
+<meta property="og:description" content="واجهات، باكيجنج، دروع، ملابس ومطبوعات. شوف شغلنا.">
+<meta property="og:image" content="https://alshehabads.github.io/assets/og.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/alexandria-arabic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
 </head>
 <body>
-  <div class="progress" id="progress" aria-hidden="true"></div>
-  <div class="ambient ambient-1" aria-hidden="true"></div>
-  <div class="ambient ambient-2" aria-hidden="true"></div>
-  <header class="topbar" id="top">
-    <div class="shell navline">
-      <a class="wordmark" href="#top" aria-label="الشهاب - الرئيسية">
-        <img class="brand-logo-small" src="assets/brand/shehab-s.webp" alt="رمز شعار الشهاب" width="52" height="52">
-        <span class="wordmark-text"><strong>الشهاب</strong><small>للدعاية والإعلان</small></span>
-      </a>
-      <nav class="desktop-links" aria-label="القائمة الرئيسية">
-        <a href="#top">الرئيسية</a>
-        <a href="#portfolio">معرض أعمالنا</a>
-        <a href="#why">عن الشهاب</a>
-        <a href="#contact">تواصل معنا</a>
-      </nav>
-      <div class="nav-cta">
-        <a href="https://wa.me/201503200115" target="_blank" rel="noopener noreferrer" class="small-gold-btn">واتساب أعمال <span aria-hidden="true">↗</span></a>
-        <button id="menuToggle" class="menu-toggle" type="button" aria-label="فتح القائمة" aria-expanded="false"><span></span><span></span><span></span></button>
-      </div>
-    </div>
-    <nav id="mobileNav" class="mobile-nav" aria-label="قائمة الموبايل" hidden><a href="#top">الرئيسية</a><a href="#portfolio">معرض أعمالنا</a><a href="#why">عن الشهاب</a><a href="#contact">تواصل معنا</a></nav>
-  </header>
+<div class="sky" aria-hidden="true"><div class="dust"></div><canvas id="near"></canvas></div>
 
-  <main>
-    <section class="hero shell" aria-label="الشهاب للدعاية والإعلان">
-      <div class="hero-text">
-        <div class="eyebrow enter"><i></i> أهلاً بك في معرض الشهاب</div>
-        <h1 class="enter">كل ما يخص<br><span class="shine-heading">الدعاية والإعلان</span></h1>
-        <p class="hero-value enter">بأفضل سعر وأعلى جودة<span class="sparkle-inline">✦</span></p>
-        <p class="hero-summary enter">طباعة، باكيجنج، دروع، تيشرتات، أعلام، لافتات وواجهات كلادينج. أعمال متنوعة وتنفيذ يهتم بالتفاصيل.</p>
-        <div class="hero-buttons enter">
-          <a href="#portfolio" class="btn btn-gold">استعرض أعمالنا <span>↙</span></a>
-          <a href="https://wa.me/201503200115" target="_blank" rel="noopener noreferrer" class="btn btn-outline">اطلب عبر واتساب أعمال <span>↗</span></a>
-        </div>
-        <div class="hero-points enter"><span><b class="point-dot"></b> شغل من تنفيذنا</span><span><b class="point-dot"></b> أقسام متعددة</span><span><b class="point-dot"></b> تصفّح سهل للموبايل</span></div>
-      </div>
-      <div class="hero-visual logo-visual" aria-label="شعار الشهاب">
-        <div class="logo-aura aura-one" aria-hidden="true"></div>
-        <div class="logo-aura aura-two" aria-hidden="true"></div>
-        <div class="logo-stage-main">
-          <span class="logo-shine" aria-hidden="true"></span>
-          <img class="hero-logo-image" src="assets/brand/shehab-logo.webp" alt="لوجو الشهاب للدعاية والإعلان" fetchpriority="high" decoding="async">
-        </div>
-        <span class="logo-spark spark-one" aria-hidden="true">✦</span>
-        <span class="logo-spark spark-two" aria-hidden="true">✧</span>
-      </div>
-      <a class="scroll-cue" href="#portfolio" aria-label="انزل لمعرض الأعمال"><span>انزل واكتشف أعمالنا</span><i>↓</i></a>
-    </section>
+<header class="nav glass">
+  <a href="#top" class="logo"><img src="assets/brand/wordmark.webp" alt="الشهاب، أول الصفحة" width="560" height="241"></a>
+  <div class="strip"><button type="button" id="spyA" aria-label="المنتجات اللي قبلها">❯</button><nav id="spy" aria-label="كل المنتجات"><a href="#expo"><i style="--n:0"></i>بوب أب</a><a href="#tshirts"><i style="--n:1"></i>تيشرتات</a><a href="#stamps"><i style="--n:2"></i>أختام</a><a href="#metal"><i style="--n:3"></i>بوكس معدن</a><a href="#p-acrylic-boxes"><i style="--n:4"></i>بوكس أكريليك</a><a href="#boxes"><i style="--n:5"></i>باكيجنج</a><a href="#flags"><i style="--n:6"></i>أعلام ريشة</a><a href="#p-desk-flags"><i style="--n:7"></i>أعلام مكتب</a><a href="#awards"><i style="--n:8"></i>دروع</a><a href="#p-certificates"><i style="--n:9"></i>شهادات تقدير</a><a href="#p-desk-stand"><i style="--n:10"></i>استاند مكتب</a><a href="#signs"><i style="--n:11"></i>واجهات</a><a href="#p-acrylic-panels"><i style="--n:12"></i>لوحات أكريليك</a><a href="#stickers"><i style="--n:13"></i>استيكرات</a><a href="#prints"><i style="--n:14"></i>مجات</a><a href="#p-prescriptions"><i style="--n:15"></i>روشتات</a><a href="#p-banner-printing"><i style="--n:16"></i>بنر</a><a href="#p-rollup"><i style="--n:17"></i>رول أب</a><a href="#p-polo"><i style="--n:18"></i>بولو</a><a href="#p-embroidered-caps"><i style="--n:19"></i>كابات</a><a href="#p-graduation-outfits"><i style="--n:20"></i>ملابس تخرج</a><a href="#p-printed-vests"><i style="--n:21"></i>فيستات</a></nav><button type="button" id="spyB" aria-label="باقي المنتجات">❮</button></div>
+  <a class="btn gold" href="#contact">تواصل معنا</a>
+</header>
 
-    <section class="marquee-band" aria-label="خدمات الشهاب">
-      <div class="marquee-track" id="marqueeTrack"></div>
-    </section>
+<main id="top">
+<section class="hero" id="hero">
+  <canvas id="orbitBack" aria-hidden="true"></canvas>
+  <h1 aria-label="الشهاب للدعاية والإعلان 01008181252"><span class="gold3d" id="gold3d"><img class="face" src="assets/brand/full.webp" alt="" width="1000" height="816" fetchpriority="high"><span class="sweep"></span>
+    <svg class="comet" id="comet" viewBox="0 0 1630 1330" aria-hidden="true"><defs><linearGradient id="tail" gradientUnits="userSpaceOnUse" x1="390" y1="150" x2="40" y2="370"><stop offset="0" stop-color="#fff"/><stop offset=".5" stop-color="#ffe9b0" stop-opacity=".75"/><stop offset="1" stop-color="#ffc860" stop-opacity="0"/></linearGradient></defs><path fill="url(#tail)" d="M388 125C240 158 110 238 21 378 98 292 220 214 382 181Z"/><path id="dock" fill="#fffdf4" d="M379 60Q414 82 431 117 474 112 512 119 480 142 456 168 466 206 464 247 444 215 413 200 388 236 353 261 372 222 376 182L382 126Q384 92 379 60Z"/></svg></span></h1>
+  <canvas id="orbitFront" aria-hidden="true"></canvas>
+  <div class="intro"><p class="hi">أهلاً بك في معرض الشهاب</p><h2>كل ما يخص <span>الدعاية والإعلان</span></h2><p class="best">بأفضل سعر وأعلى جودة ✦</p>
+  <div class="row"><a class="btn gold" href="#expo">شوف شغلنا</a><a class="btn glass" href="https://wa.me/201008181252" target="_blank" rel="noopener">كلمنا واتساب</a></div></div>
+  <canvas id="shehab" width="246" height="340" aria-hidden="true"></canvas>
+  <div class="planet" aria-hidden="true"></div>
+</section>
 
-    <section class="portfolio-section" id="portfolio">
-      <div class="shell">
-        <div class="section-heading reveal">
-          <div><span class="section-kicker">أعمالنا</span><h2>كل قسم وراه <em>حكاية.</em></h2><p>اختار قسم وافتح الفولدر علشان تشوف كل الصور والتفاصيل. تقدر تقلب بين الصور بالسحب على الموبايل.</p></div>
-          <div class="portfolio-count"><strong id="categoryTotal">20</strong><span>قسم من أعمالنا</span></div>
-        </div>
-        <div class="filter-wrap reveal"><div class="filter-buttons" id="filters" role="group" aria-label="تصفية الأقسام"></div><span class="filter-hint">اختار القسم المناسب لك <span aria-hidden="true">↙</span></span></div>
-        <div class="folders-grid" id="foldersGrid" aria-live="polite"></div>
-        <p class="bottom-hint reveal">كل فولدر قابل للفتح — اضغط وشوف الصور من جوّه ✦</p>
-      </div>
-    </section>
-
-    <section class="statement-section" id="why">
-      <div class="shell statement-grid">
-        <div class="statement-graphic reveal"><div class="graphic-circle"><span class="graphic-star">✳</span><strong>الشهاب</strong><small>للدعاية والإعلان</small></div><span class="graphic-caption">من فكرة بسيطة… لشغل ظاهر ومميز</span></div>
-        <div class="statement-copy reveal"><span class="section-kicker">عن الشهاب</span><h2>شغلك يستاهل<br><em>يتقدم بأفضل صورة.</em></h2><p>الشهاب للدعاية والإعلان متخصصون في جميع أعمال الدعاية والإعلان والطباعة وتجهيزات المحلات بأعلى جودة.</p><p>تصفح النماذج الموجودة في معرضنا، واختار الخدمة اللي تناسب احتياجك، وتواصل معانا علشان نعرف تفاصيل طلبك.</p><a href="#contact" class="inline-link">تواصل مع الشهاب <span aria-hidden="true">←</span></a></div>
-      </div>
-    </section>
-
-    <section class="contact-section" id="contact">
-      <div class="shell"><div class="contact-shell reveal"><div class="contact-bg-orb"></div>
-        <div class="contact-copy"><span class="section-kicker">تواصل معنا</span><h2>جاهز تبدأ<br><em>شغلك مع الشهاب؟</em></h2><p>ابعتلنا تفاصيل طلبك أو صورة مرجعية، وهنساعدك تعرف أنسب طريقة للتنفيذ.</p><div class="cta-row"><a href="https://wa.me/201503200115" target="_blank" rel="noopener noreferrer" class="btn btn-gold">واتساب أعمال ↗</a><a href="https://wa.me/201008181252" target="_blank" rel="noopener noreferrer" class="btn btn-outline">واتساب عادي ↗</a></div></div>
-        <div class="contact-details">
-          <a href="tel:+201503200115" class="contact-item"><span class="contact-item-icon">☎</span><span><small>واتساب أعمال / اتصال</small><strong dir="ltr">01503200115</strong></span><b>↗</b></a>
-          <a href="tel:+201008181252" class="contact-item"><span class="contact-item-icon">☎</span><span><small>واتساب عادي / اتصال</small><strong dir="ltr">01008181252</strong></span><b>↗</b></a>
-          <a href="mailto:shehabm213425@gmail.com" class="contact-item"><span class="contact-item-icon">✉</span><span><small>البريد الإلكتروني</small><strong dir="ltr" class="contact-email">shehabm213425@gmail.com</strong></span><b>↗</b></a>
-          <a href="https://www.facebook.com/Shehab2134" target="_blank" rel="noopener noreferrer" class="contact-item"><span class="contact-item-icon contact-facebook">f</span><span><small>صفحتنا على فيسبوك</small><strong>الشهاب للدعاية والإعلان</strong></span><b>↗</b></a>
-          <a href="https://www.tiktok.com/@alshehab_advertising" target="_blank" rel="noopener noreferrer" class="contact-item"><span class="contact-item-icon contact-tiktok" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" width="23" height="23"><path d="M16.65 2c.1 2.1 1.3 3.3 3.35 3.45v3.25a9.3 9.3 0 0 1-3.35-.8v6.66a6.55 6.55 0 1 1-6.55-6.54c.32 0 .61.03.92.07v3.3a3.5 3.5 0 0 0-.92-.12 3.29 3.29 0 1 0 3.3 3.29V2z"/></svg></span><span><small>تابع أعمالنا على تيك توك</small><strong dir="ltr">@alshehab_advertising</strong></span><b>↗</b></a>
-        </div>
-      </div></div>
-    </section>
-  </main>
-
-  <footer class="site-footer"><div class="shell footer-row"><a class="footer-logo" href="#top"><img class="brand-logo-small footer-brand-image" src="assets/brand/shehab-header.webp" alt="لوجو الشهاب" width="66" height="39"><span><strong>الشهاب</strong><small>للدعاية والإعلان</small></span></a><p>© <span id="year"></span> الشهاب للدعاية والإعلان. جميع الحقوق محفوظة.</p><a href="#top" class="back-top">العودة للأعلى ↑</a></div></footer>
-
-  <div class="quick-actions" aria-label="تواصل سريع"><a href="https://wa.me/201503200115" rel="noopener noreferrer" target="_blank" class="float-contact" title="واتساب أعمال"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 2.8a13.1 13.1 0 0 0-11.3 19.8L2.9 29l6.6-1.7A13.2 13.2 0 1 0 16 2.8Zm0 23.9c-2.2 0-4.3-.7-6-1.8l-.4-.2-3.9 1 1-3.8-.2-.4a10.5 10.5 0 1 1 9.5 5.2Zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.1-.4.2-.8 0-.3-.2-1.4-.5-2.6-1.6-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.2-.7l.5-.6c.2-.2.3-.4.4-.6.1-.2 0-.4 0-.6-.1-.2-.7-1.7-1-2.4-.3-.6-.6-.5-.8-.5h-.7c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.1 1.3 3.4c.2.2 2.3 3.6 5.6 4.9.8.3 1.5.5 2 .6.8.3 1.5.2 2 0 .7-.1 1.9-.8 2.2-1.6.3-.8.3-1.5.2-1.7 0-.1-.3-.2-.6-.4Z"/></svg><span>واتساب أعمال</span></a></div>
-
-  <div id="galleryOverlay" class="gallery-overlay" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="dialogTitle">
-    <div class="gallery-backdrop" data-close="true"></div>
-    <div class="gallery-panel" tabindex="-1">
-      <div class="gallery-panel-head"><div class="modal-location"><span>معرض أعمال الشهاب</span><span class="crumb">/</span><strong id="dialogTitle">القسم</strong></div><button type="button" class="close-gallery" id="closeGallery" aria-label="إغلاق المعرض">✕ <span>إغلاق</span></button></div>
-      <div class="gallery-panel-body"><div class="gallery-main"><div class="gallery-topline"><span id="dialogGroup" class="eyebrow tiny"></span><span id="slideCounter" class="slide-counter" dir="ltr">01 / 05</span></div>
-        <div class="image-stage" id="imageStage" aria-label="صور القسم - اسحب للتقليب"><img id="stageImage" src="" alt="" decoding="async"><span class="stage-shine" aria-hidden="true"></span><span class="slide-progress" id="slideProgress" aria-hidden="true"></span><button type="button" id="prevImage" class="stage-arrow stage-right" aria-label="الصورة السابقة">❯</button><button type="button" id="nextImage" class="stage-arrow stage-left" aria-label="الصورة التالية">❮</button></div>
-        <div class="stage-bottom"><h3 id="imageTitle"></h3><span class="swipe-hint">اسحب الصورة للتقليب ⇄</span></div>
-      </div><aside class="gallery-sidebar"><span class="section-kicker">داخل الفولدر</span><h3 id="categoryTitle"></h3><p id="categoryDescription"></p><div class="sidebar-divider"></div><div class="thumb-label"><b>صور الأعمال</b><span id="photoCount"></span></div><div class="thumb-grid" id="thumbGrid"></div><a id="categoryWhatsapp" target="_blank" rel="noopener noreferrer" class="btn btn-gold gallery-request">استفسر عن القسم ↗</a></aside></div>
+<section class="wrap" id="expo">
+  <div class="head"><h2>بوب أب</h2><p>خلفية عرض للمعارض والمؤتمرات والافتتاحات. ركّبه بنفسك وشوف بيتفرد إزاي.</p></div>
+  <div class="boxer glass">
+    <div class="stage" id="popStage" role="img" aria-label="بوب أب بيتركب خطوة خطوة"><canvas id="pop"></canvas></div>
+    <div class="ctl">
+      <div class="steps" role="group" aria-label="خطوات تركيب البوب أب"><button type="button" data-p="0">الشنطة</button><button type="button" data-p=".5">الهيكل</button><button type="button" data-p=".78">الجرافيك</button><button type="button" data-p="1">جاهز</button></div>
+      <p id="popSay"></p>
+      <label for="popRange"><span>مطوي</span><input id="popRange" type="range" min="0" max="1000" value="1000" aria-label="اطوي أو افرد البوب أب"><span>مفرود</span></label>
+      <button class="btn" type="button" id="popBack">شوف الضهر</button>
     </div>
   </div>
+</section>
+
+<section class="wrap" id="tshirts">
+  <div class="head"><h2>تيشرتات تخرج</h2><p>صورتك واسمك واسم الدفعة، مطبوعين على الوش والضهر.</p></div>
+  <div class="teecard glass">
+    <div class="tpics"><img src="assets/try/tee-s.webp" alt="تيشرت تخرج أبيض سادة، الوش" width="560" height="700" loading="lazy"><img src="assets/try/tee-back-s.webp" alt="نفس التيشرت من الضهر" width="560" height="700" loading="lazy"></div>
+    <div class="ctl"><div><h3>صمّم تيشرت التخرج بنفسك</h3><p>حط صورتك ولوجو الكلية، واكتب اسمك أو اسم الدفعة، وشوفه مطبوع على الوش والضهر قبل ما تطلب.</p></div><div class="howgo go cheer"><button class="btn gold" type="button" data-design="tee">صمّم تيشرتك</button><img src="assets/new/shehab-cheer.webp" alt="" width="221" height="340" loading="lazy"></div></div>
+  </div>
+</section>
+
+<section class="wrap" id="stamps">
+  <div class="head"><h2>أختام</h2><p>أختام مكنة للشركات والعيادات والمحلات، مدوّرة ومستطيلة.</p></div>
+  <div class="teecard glass">
+    <div class="tpics"><img src="assets/try/stamp-card-round.webp" alt="مكنة ختم مدوّرة وجنبها ورقة مختومة" width="600" height="589" loading="lazy"><img src="assets/try/stamp-card-rect.webp" alt="مكنة ختم مستطيلة وجنبها ورقة مختومة" width="600" height="589" loading="lazy"></div>
+    <div class="ctl"><div><h3>صمّم ختمك بنفسك</h3><p>اختار المكنة، واكتب بياناتك، وشوف الختم مطبوع على الورقة قبل ما تطلب.</p></div><div class="howgo go point"><button class="btn gold" type="button" data-design="stamp">صمّم ختمك</button><img src="assets/new/shehab-point.webp" alt="" width="276" height="340" loading="lazy"></div></div>
+  </div>
+</section>
+
+<section class="wrap" id="metal">
+  <div class="teecard one glass">
+    <div class="tpics"><img src="assets/new/metal-lit-s.webp" alt="بوكس معدن مضيء باسم صاحب البيت ورقمه بالليل" width="1000" height="976" loading="lazy"></div>
+    <div class="ctl"><div><h3>بوكس معدن مضيء</h3><p>اكتب اسمك ورقم بيتك، وشوفهم منوّرين على البوكس قبل ما تطلب.</p></div><div class="howgo go point"><button class="btn gold" type="button" data-design="metal">صمّم البوكس</button><img src="assets/new/shehab-point.webp" alt="" width="276" height="340" loading="lazy"></div></div>
+  </div>
+  <div class="more" id="p-acrylic-boxes" data-group="signs"><div class="sub"><h3>بوكسات أكريليك مضيئة وأرقام فلل</h3></div></div>
+</section>
+
+<section class="wrap" id="boxes">
+  <div class="head"><h2>باكيجنج</h2><p>علبة بخاخ نانودام</p></div>
+  <div class="boxer glass">
+    <div class="stage" id="stage" role="img" aria-label="علبة نانودام ثلاثية الأبعاد"><div class="world" id="world"></div></div>
+    <div class="ctl">
+      <div class="seg" role="group" aria-label="وضع العلبة"><button type="button" data-t="0">مفرودة</button><button type="button" data-t=".62">مفتوحة</button><button type="button" data-t="1">مقفولة</button></div>
+      <label for="fold"><span>افرد</span><input id="fold" type="range" min="0" max="1000" value="620" aria-label="افرد أو اقفل العلبة"><span>اقفل</span></label>
+      <dl><div><dt>المقاس</dt><dd>3.9 × 3.9 × 16 سم</dd></div><div><dt>القفلة</dt><dd>لسان من فوق ومن تحت</dd></div><div><dt>من جوه</dt><dd>أبيض سادة</dd></div></dl>
+    </div>
+  </div>
+
+  <div class="sub"><h3>من العلب اللي نفذناها</h3></div>
+  <div class="shelf">
+    <div class="rail" id="rail" tabindex="0" aria-label="رف العلب"></div>
+    <div class="ledge glass"><button type="button" id="prev" aria-label="العلبة السابقة">❯</button><p id="boxName" aria-live="polite"></p><button type="button" id="next" aria-label="العلبة التالية">❮</button></div>
+  </div>
+</section>
+
+<section class="wrap" id="flags">
+  <div class="head"><h2>أعلام</h2><p>أعلام ريشة للمحلات والفعاليات، وأعلام مكتب.</p></div>
+  <div class="mast glass">
+    <div class="fleet"><button type="button" data-open="feather-flags" data-i="1"><canvas data-flag="1" role="img" aria-label="علم ريشة وسط، دار رحيق الكتب"></canvas><span>علم وسط</span></button><button type="button" data-open="feather-flags" data-i="0"><canvas data-flag="2" role="img" aria-label="علم عمولة 4 متر، صن فورس"></canvas><span>علم عمولة 4 متر</span></button><button type="button" data-open="feather-flags" data-i="2"><canvas data-flag="3" role="img" aria-label="علم ريشة وسط، كافيه المكان"></canvas><span>علم وسط</span></button></div>
+    <div class="specs">
+      <div><h3>علم ريشة وسط</h3><ul><li>قماش ترجال تقيل</li><li>ساري استاندرد</li><li>قاعدة مربعة</li></ul></div>
+      <div><h3>علم عمولة 4 متر</h3><ul><li>قماش 70 × 290 سم</li><li>ساري 4 متر، سمك 1.5 مللي</li><li>زور حديد عمولة مقاس 32</li><li>ريشة استانلس وقاعدة مربعة</li></ul></div>
+    </div>
+  </div>
+  <div class="teecard one glass">
+    <div class="tpics"><img src="assets/try/flag-s.webp" alt="علم ريشة أبيض سادة" width="720" height="1000" loading="lazy"></div>
+    <div class="ctl"><div><h3>صمّم علمك بنفسك</h3><p>اختار لون العلم، وحط اللوجو والخلفية بتاعتك واسم مكانك، وشوف شكله قبل ما تطلب.</p></div><div class="howgo go wave"><button class="btn gold" type="button" data-design="flag">صمّم علمك</button><img src="assets/new/shehab-wave.webp" alt="" width="194" height="340" loading="lazy"></div></div>
+  </div>
+  <div class="more" id="p-desk-flags" data-group="flags"><div class="sub"><h3>أعلام مكتب</h3></div></div>
+</section>
+
+<section class="wrap" id="awards">
+  <div class="head"><h2>دروع وتكريم</h2><p>دروع قطيفة وكريستال وخشب ومستوردة، ومعاها شهادات التقدير واستاند المكتب.</p></div>
+  <div class="try show3d glass" id="award3d">
+    <div class="tscene"><img src="assets/pic/imported-awards-01.webp" alt="" loading="lazy"><canvas tabindex="0" role="img" aria-label="الدرع المستورد بيتلف من كل ناحية"></canvas><span class="tip glass">لفّه بإيدك</span></div>
+    <div class="ctl"><div><h3>الدرع المستورد</h3><p>علبة خشب نبيتي ببطانة فاتحة، وجواها درع خشب بلوحة دهبي بإطار منقوش.</p></div>
+    <p>لفّه وشوفه من كل ناحية، وافتح العلبة واقفلها.</p>
+    <div class="row"><button class="btn" type="button" data-a="lid">اقفل العلبة</button><a class="btn gold" target="_blank" rel="noopener" href="https://wa.me/201008181252?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%20%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D8%B1%D8%AF%20%D8%A7%D9%84%D8%AE%D8%B4%D8%A8">اطلب ده</a></div></div>
+  </div>
+  <div class="folders" id="folders"></div>
+  <div class="more" id="p-certificates" data-group="certs"><div class="sub"><h3>شهادات تقدير</h3></div></div>
+  <div class="more" id="p-desk-stand" data-group="last"><div class="sub"><h3>استاند مكتب</h3></div></div>
+</section>
+
+<section class="wrap" id="signs">
+  <div class="head"><h2>لافتات وواجهات</h2><p>كلادينج، حروف بارزة مضيئة، ولوحات أكريليك للمحلات والعيادات.</p></div>
+  <div class="trio duo">
+    <figure><div class="store" id="store">
+      <img src="assets/new/store-on.webp" alt="واجهة صيدلية بحروف مضيئة" width="1086" height="1448" loading="lazy"><img class="off" src="assets/new/store-off.webp" alt="" loading="lazy"><img class="sign" src="assets/new/store-sign.webp" alt="" loading="lazy">
+      <button class="switch glass" id="power" type="button" role="switch" aria-checked="true"><span class="knob"></span><span id="powerText">اطفي اليافطة</span></button></div>
+      <figcaption><b>واجهة صيدلية</b>كلادينج وحروف مضيئة. جرّب الزرار.</figcaption></figure>
+    <figure><button class="shot" data-open="cladding" data-i="0"><img src="assets/work/cladding/02.webp" alt="واجهة قصر الطب بحروف دهبي مضيئة" width="1086" height="1448" loading="lazy"></button><figcaption><b>قصر الطب</b>حروف مضيئة على واجهة المبنى.</figcaption></figure>
+  </div>
+  <div class="more" id="p-acrylic-panels" data-group="panels"><div class="sub"><h3>لوحات أكريليك</h3></div></div>
+</section>
+
+<section class="wrap" id="stickers">
+  <div class="head"><h2>استيكرات</h2><p>ملصقات للمنتجات والعبوات والجرادل والزجاجات.</p></div>
+  <div class="press glass" id="press">
+    <div class="txt"><h3>ملصق كوشيه لتغليف المنتجات</h3><p>ملصق برجر زيد، 8.5 × 11.5 سم: بيتطبع على فرخ كوشيه لامع، يتقص على حدوده، ويتلزق على العبوة.</p><button class="btn" type="button" id="replay">شوف القص تاني</button></div>
+    <div class="sheet" id="sheet" aria-hidden="true"></div>
+    <div class="pack" id="pack"><div class="meat" aria-hidden="true"></div><div class="film" aria-hidden="true"></div><img class="label" id="label" alt="ملصق برجر زيد على العبوة" width="964" height="1304"><div class="glare" aria-hidden="true"></div></div>
+  </div>
+  <div class="more" data-group="stickers"><div class="sub"></div></div>
+</section>
+
+<section class="wrap" id="prints">
+  <div class="head"><h2>مجات ومطبوعات</h2><p>طباعة على المجات، روشتات، بنرات ورول أب.</p></div>
+  <div class="teecard one glass">
+    <div class="tpics"><img src="assets/try/mug-s.webp" alt="مج أزرق بإيد وردي، سادة" width="1000" height="797" loading="lazy"></div>
+    <div class="ctl"><div><h3>صمّم المج بنفسك</h3><p>حط صورتك أو اللوجو، أو اكتب اسم، وشوفه مطبوع على المج قبل ما تطلب.</p></div><div class="howgo go thumb"><button class="btn gold" type="button" data-design="mug">صمّم المج</button><img src="assets/new/shehab-thumb.webp" alt="" width="167" height="340" loading="lazy"></div></div>
+  </div>
+  <div class="more" data-group="prints"><div class="sub"></div></div>
+</section>
+
+<section class="wrap" id="wear">
+  <div class="head"><h2>ملابس وتطريز</h2><p>بولو وكابات بالتطريز، فيستات مطبوعة، وأطقم تخرج.</p></div>
+  <div class="more" data-group="wear"><div class="sub"></div></div>
+</section>
+
+<section class="wrap" id="how">
+  <div class="head"><h2>الطلب بيمشي إزاي؟</h2></div>
+  <div class="how glass">
+    <ol>
+      <li><h3>قولنا محتاج إيه</h3><p>كلمنا على واتساب وقولنا نوع الشغل والمقاس والكمية.</p></li>
+      <li><h3>بنعمل بروفا قبل التنفيذ</h3><p>تشوف البروفا وتوافق عليها الأول.</p></li>
+      <li><h3>استلم شغلك</h3><p>بعد موافقتك بننفّذ ونسلّمك الشغل جاهز.</p></li>
+    </ol>
+    <div class="howgo"><a class="btn gold" href="https://wa.me/201008181252?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B4%D8%BA%D9%84" target="_blank" rel="noopener">ابدأ طلبك</a><img src="assets/new/shehab-point.webp" alt="" width="276" height="340" loading="lazy"></div>
+  </div>
+</section>
+
+<section class="wrap" id="contact">
+  <h2 class="sr">تواصل معنا</h2>
+  <div class="contact glass">
+    <ul>
+      <li><a class="glass" href="tel:+201503200115"><span>اتصال وواتساب أعمال</span><b dir="ltr">01503200115</b></a></li>
+      <li><a class="glass" href="https://wa.me/201008181252" target="_blank" rel="noopener"><span>اتصال وواتساب</span><b dir="ltr">01008181252</b></a></li>
+      <li><a class="glass" href="https://www.facebook.com/Shehab2134" target="_blank" rel="noopener"><span>فيسبوك</span><b>الشهاب للدعاية والإعلان</b></a></li>
+      <li><a class="glass" href="https://www.tiktok.com/@alshehab_advertising" target="_blank" rel="noopener"><span>تيك توك</span><b dir="ltr">@alshehab_advertising</b></a></li>
+      <li><a class="glass" href="mailto:shehabm213425@gmail.com"><span>إيميل</span><b dir="ltr">shehabm213425@gmail.com</b></a></li>
+      <li class="go"><a href="https://wa.me/201008181252" target="_blank" rel="noopener">ابدأ محادثة واتساب</a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="wrap"><p>© <span id="year">2026</span> الشهاب للدعاية والإعلان</p><a href="#top">ارجع لفوق</a></footer>
+
+<a class="wa" id="wa" aria-label="كلمنا على واتساب" href="https://wa.me/201008181252" target="_blank" rel="noopener"><img src="assets/brand/whatsapp.webp" alt="" width="192" height="192"></a>
+
+<dialog id="teeDlg" class="tee" aria-labelledby="teeT">
+  <div class="vhead"><h2 id="teeT">صمّم تيشرتك</h2><div class="seg" role="group" aria-label="ناحية التيشرت"><button type="button" class="is" data-side="tee" aria-pressed="true">الوش</button><button type="button" data-side="teeback" aria-pressed="false">الضهر</button></div><button type="button" id="teeClose" class="round" aria-label="إغلاق">✕</button></div>
+  <div class="tbody"><div class="try" data-try="tee"></div><div class="try" data-try="teeback" hidden></div><div class="try" data-try="flag" hidden></div><div class="try" data-try="mug" hidden></div>
+<div class="try" id="stampBox" data-panel="stamp" hidden>
+    <div class="tscene"><canvas id="stCv" width="1140" height="1120" role="img" aria-label="مكنة ختم وجنبها ورقة مختومة ببياناتك"></canvas><div class="helper side up" aria-hidden="true"><img src="assets/new/shehab-thumb.webp" alt="" width="167" height="340" loading="lazy"><p>اكتب بياناتك، وشوف الختم</p></div></div>
+    <div class="ctl"><div class="mch" role="group" aria-label="نوع المكنة"><button type="button" data-m="round" aria-pressed="true"><img src="assets/try/stamp-round-t.webp" alt="">مدوّرة</button><button type="button" data-m="rect" aria-pressed="false"><img src="assets/try/stamp-rect-t.webp" alt="">مستطيلة</button></div>
+    <div class="flatw"><canvas id="stFlat" class="flat" width="800" height="800" role="img" aria-label="شكل الختم من قريب"></canvas><span class="grip" id="stGrip" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4 4 20M20 4h-6m6 0v6M4 20h6m-6 0v-6"/></svg></span></div>
+    <p class="tmsg">حرّك أي سطر بإيدك على الختم، وكبّره من الزرار الدهبي أو بصباعين.</p>
+    <div id="stF" class="stf"></div>
+    <div class="seg" role="group" aria-label="شكل الإطار"><button type="button" class="is" data-fr="2" aria-pressed="true">إطار مزدوج</button><button type="button" data-fr="1" aria-pressed="false">إطار خفيف</button><button type="button" data-fr="0" aria-pressed="false">سادة</button></div>
+    <div class="tup"><input class="sr" id="st-img" type="file" accept="image/*"><label class="btn" for="st-img">حط اللوجو</label><button class="btn" type="button" id="stDel" hidden>شيل اللوجو</button><button class="btn" type="button" id="stReset">رجّع الترتيب</button><button class="btn" type="button" id="stGo">اختم تاني</button></div><p class="tmsg" id="stMsg" role="status"></p>
+    <div class="row"><a class="btn gold" id="stAsk" target="_blank" rel="noopener">اطلب الختم</a><button class="btn" type="button" id="stSave">احفظ الصورة</button></div></div>
+  </div>
+  <div class="try mbox" id="mbox" data-panel="metal" hidden>
+    <div class="tscene"><div class="mscene lit" id="mscene" role="img" aria-label="بوكس معدن مضيء على مدخل بيت بالليل">
+      <img src="assets/new/metal-off.webp" alt="" width="1199" height="1420" loading="lazy"><img class="bare" src="assets/new/metal-bare.webp" alt="" loading="lazy"><img class="frame" src="assets/new/metal-frame.webp" alt="" loading="lazy"><img class="orig" src="assets/new/metal-name.webp" alt="" loading="lazy">
+      <div class="plate" id="plate"><div class="pn" id="pName"></div><div class="pd" id="pNum" dir="ltr"></div></div>
+    </div>
+    <div class="helper side" aria-hidden="true"><img src="assets/new/shehab-thumb.webp" alt="" width="167" height="340" loading="lazy"><p>اكتب اسمك، وشوفه منوّر</p></div></div>
+    <div class="ctl">
+      <div><h3>بوكس معدن مضيء</h3><p>اكتب اسمك ورقم بيتك وشوفهم منوّرين على البوكس.</p></div>
+      <label class="fld" for="mName">الاسم<textarea id="mName" rows="2" maxlength="40" autocomplete="off" placeholder="مثلاً: فيلا الشهاب" dir="auto"></textarea><small>عايز تنزل سطر؟ دوس Enter.</small></label>
+      <label class="fld" for="mNum">رقم البيت<input id="mNum" type="text" maxlength="9" autocomplete="off" placeholder="مثلاً: 25"></label>
+      <button class="switch glass" id="mPower" type="button" role="switch" aria-checked="true"><span class="knob"></span><span id="mPowerText">اطفي البوكس</span></button>
+      <a class="btn gold" id="mAsk" href="https://wa.me/201008181252" target="_blank" rel="noopener">اطلب واحد زيه</a>
+    </div>
+  </div></div>
+</dialog>
+
+<dialog id="viewer" class="glass" aria-labelledby="vTitle">
+  <div class="vhead"><div><h2 id="vTitle"></h2><p id="vDesc"></p></div><button type="button" id="vClose" class="round" aria-label="إغلاق">✕</button></div>
+  <div class="slides" id="slides" tabindex="0"></div>
+  <div class="vfoot"><button type="button" class="round" id="vPrev" aria-label="الصورة السابقة">❯</button><p><b id="vLabel"></b><span id="vCount"></span></p><button type="button" class="round" id="vNext" aria-label="الصورة التالية">❮</button><a class="btn gold" id="vAsk" target="_blank" rel="noopener">اسأل عنه</a></div>
+</dialog>
+<script src="js/catalog.js"></script>
+<script src="js/blur.js"></script>
+<script src="js/site.js"></script>
+<script src="js/try.js"></script>
+<script src="js/stamp.js"></script>
 </body>
 </html>
