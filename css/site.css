@@ -266,3 +266,18 @@ dialog.tee{width:min(1240px,100vw - 24px);height:calc(100dvh - 24px);background:
 @media(max-width:900px){.tee #stampBox .tscene canvas{width:100%;height:40dvh;max-height:none;object-fit:cover;object-position:50% 100%}
 #stampBox .helper.side.up{flex-direction:row;align-items:center;gap:12px;padding:8px}#stampBox .helper.side.up img{height:clamp(76px,14dvh,112px)}#stampBox .helper.side.up p{max-width:11ch}#stampBox .helper.side.up p::after{left:auto;right:-6px;bottom:calc(50% - 8px)}
 .tee #stampBox .seg{width:100%}#stampBox .seg button{white-space:nowrap;font-size:15px;padding-inline:4px}}
+
+/* أسهم اللوجو المدوّر */
+.cpad{direction:ltr;display:grid;grid-template-columns:repeat(3,52px) 26px 52px;grid-template-areas:". u . . ." "l m r . ." ". d . . .";grid-template-rows:repeat(3,48px);gap:6px;justify-content:center;padding:14px 0 6px}.cpad[hidden]{display:none}
+.cpad button{border:1px solid var(--line);border-radius:15px;background:rgba(255,255,255,.12);color:var(--ink);display:grid;place-items:center;cursor:pointer;touch-action:manipulation;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}.cpad button:hover{background:rgba(255,255,255,.2)}.cpad button:active{background:var(--gold);color:#231603}
+.cpad svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}
+.cpad [data-p=up]{grid-area:u}.cpad [data-p=left]{grid-area:l}.cpad [data-p=mid]{grid-area:m;border-radius:50%}.cpad [data-p=right]{grid-area:r}.cpad [data-p=down]{grid-area:d}.cpad [data-p=in],.cpad [data-p=out]{grid-column:5;border-radius:18px}.cpad [data-p=in]{grid-row:1/2}.cpad [data-p=out]{grid-row:3/4}
+.two .tbox:not(.pic) .drop span{display:block}
+
+/* شاشة الكتابة والكيبورد مفتوحة */
+.kdone{display:none}.tee.kb{max-height:none;margin:0 auto;padding:8px 10px;overflow:hidden;animation:none}.tee.kb[open]{grid-template-rows:minmax(0,1fr)}.kb .vhead,.kb .helper,.kb .tip,.kb .grip{display:none!important}
+.kb .tbody{overflow:hidden;border-radius:18px}.tee.kb .try{display:flex;flex-direction:column;align-items:stretch;height:100%}.tee.kb .try[hidden]{display:none}.tee.kb .tscene{align-self:stretch;width:100%;flex:1;min-height:0;position:relative;box-shadow:none;border-radius:18px}
+.tee.kb .tscene canvas,.tee.kb .mscene{position:absolute;max-width:none;max-height:none;object-fit:fill;-webkit-mask:none;mask:none}
+.tee.kb .try .ctl{flex:none;position:relative;display:block;padding:8px 0 0;padding-inline-end:92px}.kb .ctl>:not(.kcur),.kb .kcur>.fld:not(.kcur){position:absolute!important;width:1px;height:1px;min-height:0;margin:0;padding:0;overflow:hidden;opacity:0;pointer-events:none}
+.kb .stf{display:block}.kb .fld{font-size:14px;gap:2px}.kb .fld input{min-height:48px}.kb .fld small{display:none}.kb .fld :focus{outline:2px solid var(--gold);outline-offset:-2px}.kb .kdone{display:flex;position:absolute;left:10px;bottom:8px;width:82px;min-height:48px;padding:0;font-size:18px;z-index:3}
+.kb .lit .plate,.kb .lit .bare,.kb .lit .frame{animation:none}
