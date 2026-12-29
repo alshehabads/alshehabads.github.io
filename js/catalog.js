@@ -182,13 +182,6 @@ window.SHEHAB_CATALOG = [
   "description": "استيكرات للعبوات والجرادل والزجاجات.",
   "images": [
    {
-    "src": "assets/pic/stickers-01.webp",
-    "thumb": "assets/pic/stickers-01-s.webp",
-    "label": "استيكر جردل كاربو لاند",
-    "w": 608,
-    "h": 760
-   },
-   {
     "src": "assets/pic/stickers-02.webp",
     "thumb": "assets/pic/stickers-02-s.webp",
     "label": "استيكر مرقة الدجاج",

@@ -72,7 +72,7 @@ const rows={
   last:[[['desk-stand',0]]],
   panels:[[['acrylic-panels','مروحة',3.2]]],
   signs:[[['acrylic-boxes',0,1.6],['acrylic-boxes',1,1.6]]],
-  stickers:[[['stickers',0],['stickers',1],['stickers',2]]],
+  stickers:[[['stickers',0,.9],['stickers',1,.9]]],
   certs:[[['certificates',0,1.16],['framed','فولدر',1.16]]],
   prints:[[['mugs',0,1],['prescriptions',0],['banner-printing',0,.9],['rollup',0]]],
   wear:[[['polo','فولدر',1.4],['embroidered-caps','فولدر',1.4],['graduation-outfits',0]],[['graduation-shirts',0],['graduation-outfits',1],['printed-vests',0]]]};

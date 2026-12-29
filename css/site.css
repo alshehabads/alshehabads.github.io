@@ -253,3 +253,11 @@ dialog.tee{width:min(1240px,100vw - 24px);height:calc(100dvh - 24px);background:
 #tshirts .teecard,#stamps .teecard{margin-bottom:0}
 
 .fld textarea{width:100%;border-radius:16px;border:1px solid var(--line);background:rgba(0,0,0,.4);color:var(--ink);font:500 18px/1.5 Alexandria,sans-serif;padding:12px 18px;resize:none;display:block}.fld textarea::placeholder{color:#8f8c85}#mbox .fld small{font-weight:400;font-size:14px;color:#b5b1a8}
+
+/* جرّب تشيله */
+.peel{border-radius:36px;overflow:hidden;display:grid;grid-template-columns:1.25fr 1fr;align-items:center}.peel+.press{margin-top:24px}
+.pview{position:relative;aspect-ratio:1;background:#0b0a09 center/cover;overflow:hidden}.pview canvas{display:block;width:100%;height:100%}
+.ptxt{padding:clamp(20px,3.4vw,48px);display:grid;gap:16px;justify-items:start}.say{min-height:1.7em;font-weight:700;color:var(--gold2)!important}
+.grab{position:absolute;left:0;top:0;width:96px;height:96px;border:0;border-radius:50%;background:none;padding:0;cursor:grab;touch-action:none;visibility:hidden;-webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none}.ready .grab{visibility:visible}.on .grab{cursor:grabbing}
+.grab::after{content:"";position:absolute;inset:26px;border-radius:50%;border:3px solid #fff;background:rgba(20,18,14,.28);box-shadow:0 2px 12px rgba(0,0,0,.45);animation:tap 1.5s ease-in-out infinite}.used .grab::after{display:none}@keyframes tap{50%{transform:scale(1.28);opacity:.55}}
+@media(max-width:900px){.peel{grid-template-columns:1fr}}
