@@ -275,9 +275,9 @@ dialog.tee{width:min(1240px,100vw - 24px);height:calc(100dvh - 24px);background:
 .two .tbox:not(.pic) .drop span{display:block}
 
 /* شاشة الكتابة والكيبورد مفتوحة */
-.kdone{display:none}.tee.kb{max-height:none;margin:0 auto;padding:8px 10px;overflow:hidden;animation:none}.tee.kb[open]{grid-template-rows:minmax(0,1fr)}.kb .vhead,.kb .helper,.kb .tip,.kb .grip{display:none!important}
+.kdone{display:none}.tee.kb{max-height:none;margin:0 auto;padding:8px 10px;overflow:hidden;animation:none}.tee.kb{height:calc(var(--kh) + 900px)}.tee.kb[open]{grid-template-rows:calc(var(--kh) - 16px);align-content:start}.tee.kb::backdrop{background:#15120e;-webkit-backdrop-filter:none;backdrop-filter:none}.kb .vhead,.kb .helper,.kb .tip,.kb .grip{display:none!important}
 .kb .tbody{overflow:hidden;border-radius:18px}.tee.kb .try{display:flex;flex-direction:column;align-items:stretch;height:100%}.tee.kb .try[hidden]{display:none}.tee.kb .tscene{align-self:stretch;width:100%;flex:1;min-height:0;position:relative;box-shadow:none;border-radius:18px}
 .tee.kb .tscene canvas,.tee.kb .mscene{position:absolute;max-width:none;max-height:none;object-fit:fill;-webkit-mask:none;mask:none}
 .tee.kb .try .ctl{flex:none;position:relative;display:block;padding:8px 0 0;padding-inline-end:92px}.kb .ctl>:not(.kcur),.kb .kcur>.fld:not(.kcur){position:absolute!important;width:1px;height:1px;min-height:0;margin:0;padding:0;overflow:hidden;opacity:0;pointer-events:none}
-.kb .stf{display:block}.kb .fld{font-size:14px;gap:2px}.kb .fld input{min-height:48px}.kb .fld small{display:none}.kb .fld :focus{outline:2px solid var(--gold);outline-offset:-2px}.kb .kdone{display:flex;position:absolute;left:10px;bottom:8px;width:82px;min-height:48px;padding:0;font-size:18px;z-index:3}
+.kb .stf{display:block}.kb .fld{font-size:14px;gap:2px}.kb .fld input{min-height:48px}.kb .fld small{display:none}.kb .fld :focus{outline:2px solid var(--gold);outline-offset:-2px}.kb .kdone{display:flex;position:absolute;left:10px;top:calc(var(--kh) - 56px);width:82px;min-height:48px;padding:0;font-size:18px;z-index:3}
 .kb .lit .plate,.kb .lit .bare,.kb .lit .frame{animation:none}

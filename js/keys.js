@@ -9,9 +9,9 @@ function fit(){if(!P)return;const s=P.querySelector('.tscene'),n=s.querySelector
   if(P.id==='mbox')c=[.5,F.id==='mNum'?.78:.7];
   if(P.spot?.[2])w=Math.min(w,H/(P.spot[2]*1.12)/A);if(P.id==='stampBox')w=Math.min(w,H/.33/A);w=Math.max(w,Math.min(W,H/A));const h=w*A,at=(v,S,B)=>S<=B?(B-S)/2:Math.min(0,Math.max(B-S,B/2-v*S));
   Object.assign(n.style,{width:w+'px',height:h+'px',left:at(c[0],w,W)+'px',top:at(c[1],h,H)+'px'})}
-function lay(){if(!F)return;const h=V.height;full=Math.max(full,h);D.style.height=h+'px';D.style.top=V.offsetTop+'px';body.scrollTop=0;fit();if(h<full*.8)shut=true;else if(shut&&h>full*.92)F.blur()}
+function lay(){if(!F)return;const h=V.height;full=Math.max(full,h);D.style.setProperty('--kh',h+'px');D.style.top=V.offsetTop+'px';body.scrollTop=0;fit();if(h<full*.8)shut=true;else if(shut&&h>full*.92)F.blur()}
 function on(f){const first=!F;clearTimeout(tm);if(first){top0=body.scrollTop;full=Math.max(V.height,innerHeight);shut=false}else P.fit=null;for(const o of D.querySelectorAll('.kcur'))o.classList.remove('kcur');F=f;P=f.closest('.try');for(let o=f;o&&!o.classList.contains('ctl');o=o.parentElement)o.classList.add('kcur');D.classList.add('kb');P.fit=fit;lay()}
-function off(){if(!F)return;const s=P.querySelector('.tscene canvas,.mscene'),o1=P;s.removeAttribute('style');P.fit=null;requestAnimationFrame(()=>o1.redraw?.());F=P=null;D.classList.remove('kb');for(const o of D.querySelectorAll('.kcur'))o.classList.remove('kcur');D.style.height=D.style.top='';body.scrollTop=top0}
+function off(){if(!F)return;const s=P.querySelector('.tscene canvas,.mscene'),o1=P;s.removeAttribute('style');P.fit=null;requestAnimationFrame(()=>o1.redraw?.());F=P=null;D.classList.remove('kb');for(const o of D.querySelectorAll('.kcur'))o.classList.remove('kcur');D.style.removeProperty('--kh');D.style.top='';body.scrollTop=top0}
 D.addEventListener('focusin',e=>{if(small.matches&&e.target.matches(TXT))on(e.target)});
 D.addEventListener('focusout',()=>{clearTimeout(tm);tm=setTimeout(()=>{if(!document.activeElement?.matches(TXT))off()},80)});
 D.addEventListener('keydown',e=>{if(F&&e.key==='Enter'&&F.tagName==='INPUT'&&!e.isComposing){e.preventDefault();F.blur()}});
