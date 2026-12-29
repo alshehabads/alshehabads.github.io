@@ -261,3 +261,8 @@ dialog.tee{width:min(1240px,100vw - 24px);height:calc(100dvh - 24px);background:
 .grab{position:absolute;left:0;top:0;width:96px;height:96px;border:0;border-radius:50%;background:none;padding:0;cursor:grab;touch-action:none;visibility:hidden;-webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none}.ready .grab{visibility:visible}.on .grab{cursor:grabbing}
 .grab::after{content:"";position:absolute;inset:26px;border-radius:50%;border:3px solid #fff;background:rgba(20,18,14,.28);box-shadow:0 2px 12px rgba(0,0,0,.45);animation:tap 1.5s ease-in-out infinite}.used .grab::after{display:none}@keyframes tap{50%{transform:scale(1.28);opacity:.55}}
 @media(max-width:900px){.peel{grid-template-columns:1fr}}
+
+/* الختم على الموبايل: الصورة تملا العرض والختم يبان كامل */
+@media(max-width:900px){.tee #stampBox .tscene canvas{width:100%;height:40dvh;max-height:none;object-fit:cover;object-position:50% 100%}
+#stampBox .helper.side.up{flex-direction:row;align-items:center;gap:12px;padding:8px}#stampBox .helper.side.up img{height:clamp(76px,14dvh,112px)}#stampBox .helper.side.up p{max-width:11ch}#stampBox .helper.side.up p::after{left:auto;right:-6px;bottom:calc(50% - 8px)}
+.tee #stampBox .seg{width:100%}#stampBox .seg button{white-space:nowrap;font-size:15px;padding-inline:4px}}
