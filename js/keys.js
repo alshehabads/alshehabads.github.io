@@ -6,7 +6,7 @@ const VIEW={tee:{w:.6,c:[.5,.47]},teeback:{w:.6,c:[.5,.42]},flag:{w:.46,c:[.56,.
 let F=null,P=null,top0=0,full=0,shut=false,tm;
 for(const i of D.querySelectorAll(TXT))if(i.tagName==='INPUT')i.enterKeyHint='done';
 function fit(){if(!P)return;const s=P.querySelector('.tscene'),n=s.querySelector('canvas,.mscene'),k=VIEW[P.dataset.try||P.dataset.panel],W=s.clientWidth,H=s.clientHeight,A=n.tagName==='CANVAS'?n.height/n.width:1420/1199;let c=P.spot||k.c,w=W/k.w;
-  if(P.id==='mbox')c=[.5,F.id==='mNum'?.78:.7];
+  if(P.id==='mbox')c=n.classList.contains('v2')?[.54,F.id==='mNum'?.77:.56]:[.5,F.id==='mNum'?.78:.7];
   if(P.spot?.[2])w=Math.min(w,H/(P.spot[2]*1.12)/A);if(P.id==='stampBox')w=Math.min(w,H/.33/A);w=Math.max(w,Math.min(W,H/A));const h=w*A,at=(v,S,B)=>S<=B?(B-S)/2:Math.min(0,Math.max(B-S,B/2-v*S));
   Object.assign(n.style,{width:w+'px',height:h+'px',left:at(c[0],w,W)+'px',top:at(c[1],h,H)+'px'})}
 function lay(){if(!F)return;const h=V.height;full=Math.max(full,h);D.style.setProperty('--kh',h+'px');D.style.top=V.offsetTop+'px';body.scrollTop=0;fit();if(h<full*.8)shut=true;else if(shut&&h>full*.92)F.blur()}

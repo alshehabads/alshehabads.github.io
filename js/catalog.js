@@ -7,8 +7,8 @@ window.SHEHAB_CATALOG = [
   "description": "واجهات كلادينج وحروف مضيئة للمحلات والمراكز الطبية.",
   "images": [
    {
-    "src": "assets/work/cladding/02.webp",
-    "thumb": "assets/work/cladding/02-small.webp",
+    "src": "assets/work/cladding/03.webp",
+    "thumb": "assets/work/cladding/03-small.webp",
     "label": "واجهة قصر الطب",
     "w": 600,
     "h": 800
@@ -102,16 +102,9 @@ window.SHEHAB_CATALOG = [
   "description": "طابلوهات ولوحات أكريليك بأشكال مختلفة.",
   "images": [
    {
-    "src": "assets/pic/acrylic-panels-03.webp",
-    "thumb": "assets/pic/acrylic-panels-03-s.webp",
+    "src": "assets/pic/acrylic-panels-07.webp",
+    "thumb": "assets/pic/acrylic-panels-07-s.webp",
     "label": "مدارس القرآن الكريم",
-    "w": 608,
-    "h": 760
-   },
-   {
-    "src": "assets/pic/acrylic-panels-04.webp",
-    "thumb": "assets/pic/acrylic-panels-04-s.webp",
-    "label": "طابلوه طبي، قصر الطب",
     "w": 608,
     "h": 760
    },
@@ -148,50 +141,6 @@ window.SHEHAB_CATALOG = [
     "src": "assets/pic/graduation-outfits-02.webp",
     "thumb": "assets/pic/graduation-outfits-02-s.webp",
     "label": "طقم تخرج طباعة",
-    "w": 608,
-    "h": 760
-   }
-  ]
- },
- {
-  "id": "acrylic-boxes",
-  "title": "بوكس أكريليك مضيء",
-  "group": "لافتات",
-  "description": "لوحات أكريليك بإضاءة خلفية للمداخل.",
-  "images": [
-   {
-    "src": "assets/pic/acrylic-boxes-01.webp",
-    "thumb": "assets/pic/acrylic-boxes-01-s.webp",
-    "label": "يافطة فيلا مضيئة",
-    "w": 507,
-    "h": 760
-   },
-   {
-    "src": "assets/pic/acrylic-boxes-02.webp",
-    "thumb": "assets/pic/acrylic-boxes-02-s.webp",
-    "label": "رقم فيلا مضيء",
-    "w": 608,
-    "h": 760
-   }
-  ]
- },
- {
-  "id": "stickers",
-  "title": "استيكرات منتجات",
-  "group": "مطبوعات",
-  "description": "استيكرات للعبوات والجرادل والزجاجات.",
-  "images": [
-   {
-    "src": "assets/pic/stickers-02.webp",
-    "thumb": "assets/pic/stickers-02-s.webp",
-    "label": "استيكر مرقة الدجاج",
-    "w": 608,
-    "h": 760
-   },
-   {
-    "src": "assets/pic/stickers-03.webp",
-    "thumb": "assets/pic/stickers-03-s.webp",
-    "label": "استيكر شاور جل روكيت",
     "w": 608,
     "h": 760
    }
@@ -403,11 +352,11 @@ window.SHEHAB_CATALOG = [
   "description": "نماذج من أعمال طباعة البنر.",
   "images": [
    {
-    "src": "assets/pic/banner-printing-01.webp",
-    "thumb": "assets/pic/banner-printing-01-s.webp",
+    "src": "assets/pic/banner-printing-02.webp",
+    "thumb": "assets/pic/banner-printing-02-s.webp",
     "label": "طباعة بنر",
-    "w": 608,
-    "h": 760
+    "w": 700,
+    "h": 700
    }
   ]
  },
@@ -455,11 +404,11 @@ window.SHEHAB_CATALOG = [
   "description": "استاند بيتسحب من القاعدة ويتقفل جواها.",
   "images": [
    {
-    "src": "assets/pic/rollup-01.webp",
-    "thumb": "assets/pic/rollup-01-s.webp",
+    "src": "assets/pic/rollup-02.webp",
+    "thumb": "assets/pic/rollup-02-s.webp",
     "label": "رول أب، وش وضهر",
-    "w": 760,
-    "h": 585
+    "w": 700,
+    "h": 700
    }
   ]
  },

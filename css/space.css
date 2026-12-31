@@ -1,0 +1,56 @@
+/* نفس فضاء الموقع، أفتح سنة، وثابت من أول الصفحة لآخرها */
+.sky{background:#0b0a0d}.dust{opacity:1;filter:brightness(1.45)}
+.sky::after{background:radial-gradient(95% 90% at 50% 45%,transparent 55%,rgba(0,0,0,.42))}
+section.wrap{position:relative}.sun{z-index:0}
+/* الشمس */
+.sun{--arc:clamp(38px,6.5vw,104px);--ink:#241703;--soft:#432d06;--line:rgba(60,38,0,.28);color:var(--ink);margin-top:clamp(70px,9vw,130px);margin-bottom:clamp(60px,8vw,110px);padding-block:calc(var(--arc) + clamp(54px,6vw,90px))!important}
+.sun::before{content:"";position:absolute;z-index:-1;inset-block:0;left:calc(50% - 50vw);width:100vw;border-radius:50%/var(--arc);background:radial-gradient(75% 80% at 50% 45%,rgba(255,226,150,.55),transparent),url(../assets/sky/sun.webp) center/cover;box-shadow:0 0 0 2px #ffe9ac,0 0 46px 10px rgba(255,190,70,.75),0 0 150px 50px rgba(240,140,30,.42),inset 0 0 90px rgba(190,95,0,.45)}
+.sun .glass{background:none;border:0;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none}.sun p{font-weight:500}
+.sun .btn.gold{background:#1b1206;color:#fbe7ae;border-color:#1b1206}.sun .btn.gold:hover{background:#35240c}
+.sun .how li::before{background:#1b1206;color:#fbe7ae;box-shadow:none}.sun .how li:not(:last-child)::after{background:rgba(27,18,6,.5)}
+.nav.glass{background:linear-gradient(180deg,rgba(24,21,17,.84),rgba(10,9,8,.78))}
+main{overflow-x:clip}
+
+/* زجاج دهبي: كروت "صمّم بنفسك" */
+.teecard.glass,.vest.glass{position:relative;background:radial-gradient(55% 90% at 0 0,rgba(255,216,130,.36),transparent 70%),radial-gradient(60% 90% at 45% 110%,rgba(214,142,40,.3),transparent 70%),linear-gradient(rgba(150,102,32,.22),rgba(150,102,32,.22)),rgba(20,15,8,.55);border-color:rgba(255,214,130,.42);border-top-color:rgba(255,238,196,.75);box-shadow:0 24px 60px -20px rgba(0,0,0,.7),0 0 50px -14px rgba(240,180,70,.35),inset 0 1px 0 rgba(255,240,205,.35)}
+.teecard .ctl{align-self:stretch;align-content:center;position:relative;--soft:#ece2cc}
+.teecard .ctl::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(112deg,transparent 30%,rgba(255,244,214,.10) 31%,rgba(255,244,214,.03) 47%,transparent 48%,transparent 55%,rgba(255,244,214,.07) 56%,transparent 63%)}.teecard .ctl>*{position:relative;z-index:1}
+.teecard .tpics{-webkit-mask:linear-gradient(90deg,transparent,#000 var(--f));mask:linear-gradient(90deg,transparent,#000 var(--f));--f:120px}#tshirts .tpics{--f:64px}#stamps .tpics{--f:56px}
+@media(max-width:900px){.teecard .tpics,#tshirts .tpics,#stamps .tpics{-webkit-mask:linear-gradient(0deg,transparent,#000 var(--f));mask:linear-gradient(0deg,transparent,#000 var(--f));--f:44px}#flags .tpics,#tshirts .tpics{--f:24px}}
+/* الفولدر: صورة واحدة نضيفة وعدد الأشكال، والباقي بيفتح بالدوسة */
+.folder{padding:0}.jr:has(.folder){margin-top:0}
+.folder .stack img,.folder:hover .stack img{transform:none;filter:none}
+.jr .fan{gap:0;border-radius:26px;overflow:hidden;border:1px solid rgba(255,226,150,.5)}.jr .fan .stack{grid-template-columns:repeat(3,minmax(0,1fr));gap:2px}.jr .fan .stack img,.fan:hover .stack img{border:0;border-radius:0;box-shadow:none}.jr .fan .lip{border-radius:0;border:0}
+@media(max-width:700px){.jr .folder{margin-top:0}.jr .fan .stack{grid-template-columns:1fr 1fr;gap:2px}.jr .fan .stack img:first-child{grid-column:1/-1;aspect-ratio:1.05}}
+/* الملابس والمطبوعات: كل نوع لوحده بعنوانه، والاسم تحت الصورة على الفضاء */
+.calm .rows{display:grid;gap:34px 30px;grid-template-columns:repeat(var(--c),minmax(0,1fr))}.calm .jr{display:contents}
+.calm+.calm,.calm+.vest{margin-top:clamp(50px,6vw,84px)}
+.calm :is(.card,.folder){display:flex;flex-direction:column;gap:14px;width:auto;height:auto;min-width:0;margin:0;padding:0;aspect-ratio:auto;border:0;border-radius:0;overflow:visible;background:none;box-shadow:none;transform:none;grid-column:auto}
+.calm .card::before,.calm .card::after{display:none}
+.calm .card>img,.calm .stack{position:relative;inset:auto;display:block;flex:none;width:100%;height:auto;aspect-ratio:var(--q);object-fit:cover;border-radius:26px;overflow:hidden;border:1px solid rgba(255,226,150,.38);box-shadow:0 26px 50px -24px #000;transition:border-color .3s,box-shadow .3s}
+.calm .stack img{border:0;border-radius:0;box-shadow:none}
+.calm :is(.card>b,.lip){position:static;display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0;padding:0 6px;border:0;border-radius:0;background:none;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none;text-align:start;font-size:18px;font-weight:600;line-height:1.5}
+.calm .lip b{font-size:18px;margin:0}.calm .lip span{display:none}.calm .lip i{flex:none}
+@media(hover:hover){.calm :is(.card,.folder):hover :is(.stack,.card>img),.calm .card:hover>img{border-color:#ffe2a0;box-shadow:0 26px 60px -18px rgba(240,190,95,.4)}}
+.vest{border-radius:36px;overflow:hidden;display:grid;grid-template-columns:1fr 1.15fr;align-items:center}.vest .shot{display:block;aspect-ratio:auto;box-shadow:none;-webkit-mask:linear-gradient(90deg,transparent,#000 110px);mask:linear-gradient(90deg,transparent,#000 110px);width:100%;height:100%;padding:0;border:0;border-radius:0;background:none;cursor:pointer}.vest .shot img{display:block;width:100%;height:440px;object-fit:cover;object-position:50% 30%;border-radius:0}.vest .ctl h3{margin:0 0 6px}.vest .btn{justify-self:start;min-height:54px;min-width:200px}
+@media(max-width:900px){.calm.four{--c:2!important}}
+@media(max-width:700px){.calm .rows{gap:22px 12px}.calm.big{--c:1!important}.calm.three{--c:2!important}.calm.three .card:first-child,.calm.three .jr>.card:first-child{grid-column:1/-1}.calm.three .jr>.card:first-child>img{aspect-ratio:1.35}.calm :is(.card,.folder){gap:10px}.calm .card>img,.calm .stack{border-radius:20px}.calm :is(.card>b,.lip,.lip b){font-size:15px}.vest{grid-template-columns:1fr}.vest .shot{-webkit-mask:linear-gradient(0deg,transparent,#000 44px);mask:linear-gradient(0deg,transparent,#000 44px)}.vest .shot img{height:330px}.vest .btn{width:100%}}
+/* بوكس من غير تكتافون: كتابة بخط إيد، والرقم بخط كلاسيك */
+@font-face{font-family:SignScript;src:url(../assets/fonts/dancing-script-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:SignSerif;src:url(../assets/fonts/cinzel-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+.v2 .orig{display:none}.v2 .plate{height:570px;color:#fff6d6;font-weight:700;text-shadow:0 0 3px rgba(255,244,205,.75),0 0 12px rgba(255,222,150,.6),0 0 34px rgba(255,205,120,.38)}
+.v2 .pn{left:30px;right:30px;top:80px;height:206px;font-family:SignScript,Alexandria,sans-serif;line-height:1.12}.v2 .pd{left:50px;right:50px;top:348px;height:118px;font-family:SignSerif,Alexandria,sans-serif;line-height:1.1}
+.mseg{display:flex;width:100%}.mseg button{flex:1}
+/* تدويب أنعم بين الصورة والزجاج */
+.teecard .tpics,.vest .shot{--k:linear-gradient(var(--a,90deg),transparent,rgba(0,0,0,.03) calc(var(--f)*.12),rgba(0,0,0,.13) calc(var(--f)*.28),rgba(0,0,0,.34) calc(var(--f)*.46),rgba(0,0,0,.62) calc(var(--f)*.64),rgba(0,0,0,.86) calc(var(--f)*.82),#000 var(--f));-webkit-mask:var(--k)!important;mask:var(--k)!important}
+.teecard .tpics,.vest .shot{--f:210px}#tshirts .tpics{--f:96px}#stamps .tpics{--f:78px}
+@media(max-width:900px){.teecard .tpics,.vest .shot,#tshirts .tpics,#stamps .tpics{--a:0deg;--f:84px}#tshirts .tpics{--f:40px}#flags .tpics{--f:46px}#stamps .tpics{--f:44px}}
+.tee #mbox .mseg{width:100%}.tee #mbox .mseg button{white-space:nowrap;padding-inline:6px}
+@media(max-width:900px){#mbox:has(.v2) .helper{display:none}}
+.teecard .ctl::after{-webkit-mask:linear-gradient(270deg,transparent,#000 45%);mask:linear-gradient(270deg,transparent,#000 45%)}
+@media(max-width:900px){.teecard .ctl::after{-webkit-mask:linear-gradient(180deg,transparent,#000 55%);mask:linear-gradient(180deg,transparent,#000 55%)}#metal .tpics{--f:50px!important}}
+/* الاسم العربي على البوكس اللي من غير تكتافون: نفس خط بوكس التكتافون */
+.v2.ar .pn,.v2.ar .pd{font-family:Alexandria,sans-serif;font-weight:600}.v2.ar .pn{line-height:1.28}
+.teecard .both{display:inline-flex;margin-top:12px;padding:6px 16px;border-radius:99px;border:1px solid rgba(255,220,150,.45);background:rgba(255,214,130,.12);color:#ffe7b4;font-size:14.5px;font-weight:600}
+#metal.wrap{padding-top:clamp(56px,7vw,100px)}#expo.wrap{padding-bottom:clamp(50px,7vw,100px)}
+#tshirts{margin-bottom:34px}@media(max-width:700px){#tshirts{margin-bottom:22px}}

@@ -71,14 +71,13 @@ const rows={
   flags:[[['desk-flags',0],['desk-flags',1]]],
   last:[[['desk-stand',0]]],
   panels:[[['acrylic-panels','مروحة',3.2]]],
-  signs:[[['acrylic-boxes',0,1.6],['acrylic-boxes',1,1.6]]],
-  stickers:[[['stickers',0,.9],['stickers',1,.9]]],
   certs:[[['certificates',0,1.16],['framed','فولدر',1.16]]],
   prints:[[['mugs',0,1],['prescriptions',0],['banner-printing',0,.9],['rollup',0]]],
-  wear:[[['polo','فولدر',1.4],['embroidered-caps','فولدر',1.4],['graduation-outfits',0]],[['graduation-shirts',0],['graduation-outfits',1],['printed-vests',0]]]};
+  embro:[[['polo','فولدر',1.4],['embroidered-caps','فولدر',1.4]]],
+  grad:[[['graduation-shirts',0],['graduation-outfits',0],['graduation-outfits',1]]]};
 // الأقسام اللي بتتعرض كفولدر: أي صورة تضاف للقسم في catalog.js بتدخل الفولدر لوحدها
-const names={'acrylic-panels':['لوحات أكريليك','مدارس، عيادات، وأكاديميات'],'embroidered-caps':['كابات بالتطريز','ألوان وتصميمات مختلفة'],framed:['شهادة مع برواز زجاج','برواز دهبي أو أسود'],crystal:['درع كريستال','في علبة قطيفة'],stickers:['استيكرات','جرادل وزجاجات'],polo:['تيشرتات بالتطريز','بولو للمحلات والبراندات'],'velvet-awards':['دروع قطيفة','أزرق، أسود، ونبيتي'],'wood-awards':['دروع خشبية','بجناحين، مموّج، وبيضاوي'],'imported-awards':['دروع مستوردة','في علبة خشب']};
-const folder=(id,r,fan)=>{const m=cat(id).images,[t,d]=names[id];return`<button class="folder${fan?' fan':''}" type="button" data-open="${id}" data-i="0"${r?` style="--r:${r}"`:''}><span class="stack">${m.slice(0,fan?5:3).map((x,i)=>`<img src="${x.thumb}" alt="" loading="lazy" style="--i:${i}">`).reverse().join('')}</span><span class="lip glass"><b>${t}</b><span>${d}</span>${m.length>1?`<i>${m.length===2?'شكلين':m.length+(m.length>10?' شكل':' أشكال')}</i>`:''}</span></button>`};
+const names={'acrylic-panels':['لوحات أكريليك','مدارس، عيادات، وأكاديميات'],'embroidered-caps':['كابات بالتطريز','ألوان وتصميمات مختلفة'],framed:['شهادة مع برواز زجاج','برواز دهبي أو أسود'],crystal:['درع كريستال','في علبة قطيفة'],polo:['تيشرتات بالتطريز','بولو للمحلات والبراندات'],'velvet-awards':['دروع قطيفة','أزرق، أسود، ونبيتي'],'wood-awards':['دروع خشبية','بجناحين، مموّج، وبيضاوي'],'imported-awards':['دروع مستوردة','في علبة خشب']};
+const folder=(id,r,fan)=>{const m=cat(id).images,[t,d]=names[id];return`<button class="folder${fan?' fan':''}" type="button" data-open="${id}" data-i="0"${r?` style="--r:${r}"`:''}><span class="stack">${m.slice(0,fan?3:1).map(x=>`<img src="${x.thumb}" alt="" loading="lazy">`).join('')}</span><span class="lip glass"><b>${t}</b><span>${d}</span>${m.length>1?`<i>${m.length===2?'شكلين':m.length+(m.length>10?' شكل':' أشكال')}</i>`:''}</span></button>`};
 for(const el of document.querySelectorAll('.more')){if(!el.querySelector('h3'))el.querySelector('.sub').remove();
   const g=document.createElement('div');g.className='rows';g.innerHTML=rows[el.dataset.group].map(r=>`<div class="jr${r.length<3&&/flags|last/.test(el.dataset.group)?' slim':''}">`+r.map(([id,i,a])=>{if(i==='فولدر'||i==='مروحة')return folder(id,a,i==='مروحة');const m=cat(id).images[i],q=a||m.w/m.h;return`<button class="card${q>1.15?' w':''}" type="button" data-open="${id}" data-i="${i}" style="--r:${q.toFixed(3)}"><img src="${m.thumb}" alt="" loading="lazy"><b>${esc(m.label)}</b></button>`}).join('')+'</div>').join('');el.append(g);const odd=g.querySelectorAll('.card:not(.w)');if(odd.length%2)odd[odd.length-1].classList.add('solo');
   if(!still)g.onpointermove=e=>{const c=e.pointerType==='mouse'&&e.target.closest('.card');if(!c)return;const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;c.style.cssText+=`;--px:${x*100}%;--py:${y*100}%;--ry:${(x-.5)*9}deg;--rx:${(.5-y)*7}deg`;c.onpointerleave=()=>{c.style.setProperty('--rx','0deg');c.style.setProperty('--ry','0deg')}}}
@@ -124,9 +123,10 @@ addEventListener('scroll',where,{passive:true});where();
 /* ===== البوكس المعدن: اكتب اسمك وشوفه منوّر ===== */
 {const sc=$('mscene'),pl=$('plate'),nm=$('mName'),nu=$('mNum'),pw=$('mPower');
 // أركان الإطار المضيء في الصورة، عشان الاسم ياخد نفس ميل البوكس
-const Q=[[714,1101],[975,1077],[1004,1745],[740,1703]].map(([a,b])=>[a-250,b-470]);
-function place(){const k=sc.clientWidth/1199;if(!k)return;const[a,b,c,d]=Q.map(q=>q.map(v=>v*k)),dx1=b[0]-c[0],dx2=d[0]-c[0],dy1=b[1]-c[1],dy2=d[1]-c[1],sx=a[0]-b[0]+c[0]-d[0],sy=a[1]-b[1]+c[1]-d[1],D=dx1*dy2-dx2*dy1,g=(sx*dy2-dx2*sy)/D,h=(dx1*sy-sx*dy1)/D,A=(b[0]-a[0]+g*b[0])/400,B=(d[0]-a[0]+h*d[0])/1000,E=(b[1]-a[1]+g*b[1])/400,F=(d[1]-a[1]+h*d[1])/1000;
-  pl.style.transform=`matrix3d(${A},${E},0,${g/400},${B},${F},0,${h/1000},0,0,1,0,${a[0]},${a[1]},0,1)`}
+const V={1:{q:[[714,1101],[975,1077],[1004,1745],[740,1703]].map(([a,b])=>[a-250,b-470]),h:1000,n:[104,366,225],d:[118,290,125],im:['metal-off','metal-bare','metal-frame'],say:'بالتكتافون'},
+2:{q:/*Q2*/[[433.0, 581.7], [853.7, 628.5], [866.4, 1296.2], [423.9, 1313.1]]/*Q2*/,h:570,n:[150,326,184],d:[104,290,108],im:['metal2-off','metal2-bare','metal2-on'],say:'بدون تكتافون'}};let ver=1,Q=V[1].q;
+function place(){const k=sc.clientWidth/1199;if(!k)return;const[a,b,c,d]=Q.map(q=>q.map(v=>v*k)),dx1=b[0]-c[0],dx2=d[0]-c[0],dy1=b[1]-c[1],dy2=d[1]-c[1],sx=a[0]-b[0]+c[0]-d[0],sy=a[1]-b[1]+c[1]-d[1],D=dx1*dy2-dx2*dy1,g=(sx*dy2-dx2*sy)/D,h=(dx1*sy-sx*dy1)/D,A=(b[0]-a[0]+g*b[0])/400,B=(d[0]-a[0]+h*d[0])/V[ver].h,E=(b[1]-a[1]+g*b[1])/400,F=(d[1]-a[1]+h*d[1])/V[ver].h;
+  pl.style.transform=`matrix3d(${A},${E},0,${g/400},${B},${F},0,${h/V[ver].h},0,0,1,0,${a[0]},${a[1]},0,1)`}
 // الكلمة الإنجليزي الطويلة اللازقة بتتقسم عند حرف كابيتال أو شرطة أو كلمة معروفة، عشان تنزل سطرين بدل ما تصغر
 const KW='advertising|company|group|trading|engineering|pharmacy|clinic|hospital|center|centre|store|house|home|villa|family|office|design|studio|restaurant|cafe|hotel|school|academy|contracting|construction|decor|furniture|import|export|egypt|tower|garden|print|media';
 const bits=w=>w.length<12||!/^[\x21-\x7e]+$/.test(w)?[w]:w.replace(/([a-z])(?=[A-Z])|([-_.&/+])(?=\w)/g,'$1$2 ').split(' ').flatMap(q=>q.length<12?[q]:q.replace(new RegExp('('+KW+')','gi'),' $1 ').replace(/^(abd[eu]l|abdal)(?=\w{5})/i,'$1 ').trim().split(/\s+/));
@@ -134,10 +134,13 @@ function put(el,t,max,wide,high){el.innerHTML='';const s=document.createElement(
   for(let n=1;n<=(own.length>1?1:Math.min(3,w.length));n++){let L=[];let c=w.slice(),left=t.length/n;if(own.length>1)L=own.length>3?[own[0],own[1],own.slice(2).join(' ')]:own;else{while(L.length<n-1){let r=[c.shift()];while(c.length>n-L.length-1&&(r.join('')+c[0]).trim().length<=left+2)r.push(c.shift());L.push(r.join('').trim())}L.push(c.join('').trim());L=L.map((q,i)=>i<L.length-1?q.replace(/[-_.\/+]$/,''):q)}
     s.textContent='';L.forEach((q,i)=>{if(i)s.append(document.createElement('br'));s.append(q)});s.style.cssText='font-size:100px;white-space:nowrap;display:block;width:max-content;text-align:center';const f=Math.min(max,100*wide/s.offsetWidth,100*high/s.offsetHeight);if(f>best){best=f;put.h=s.innerHTML}}
   s.innerHTML=put.h;s.style.fontSize=best+'px'}
-function type(){const a=nm.value.trim(),b=nu.value.trim();sc.classList.toggle('typed',!!(a||b));$('mbox').classList.toggle('has',!!(a||b));if(a||b){$('pName').replaceChildren();$('pNum').replaceChildren();if(a)put($('pName'),a,104,366,225);if(b)put($('pNum'),b,118,290,125)}
-  $('mAsk').href='https://wa.me/201008181252?text='+encodeURIComponent('عايز بوكس معدن مضيء'+(a?'، الاسم: '+a.replace(/\s*\n+\s*/g,' / '):'')+(b?'، الرقم: '+b:''));place()}
+function type(){let a=nm.value.trim(),b=nu.value.trim();const my=!!(a||b),A0=a,B0=b;if(ver===2&&!my){a='Villa';b='E67'}sc.classList.toggle('ar',/[\u0600-\u06ff]/.test(a||b));sc.classList.toggle('typed',!!(a||b));$('mbox').classList.toggle('has',my);if(a||b){$('pName').replaceChildren();$('pNum').replaceChildren();if(a)put($('pName'),a,...V[ver].n);if(b)put($('pNum'),b,...V[ver].d)}a=A0;b=B0;
+  $('mAsk').href='https://wa.me/201008181252?text='+encodeURIComponent('عايز بوكس معدن مضيء '+V[ver].say+(a?'، الاسم: '+a.replace(/\s*\n+\s*/g,' / '):'')+(b?'، الرقم: '+b:''));place()}
 nm.oninput=nu.oninput=()=>{if(!sc.classList.contains('lit'))sw2(true);type()};
 function sw2(v){sc.classList.toggle('lit',v);pw.setAttribute('aria-checked',v);$('mPowerText').textContent=v?'اطفي البوكس':'نوّر البوكس'}
+// نوع البوكس: بالتكتافون أو من غيره
+const pick=v=>{for(const b of $('mSeg').children){const on=+b.dataset.v===v;b.classList.toggle('is',on);b.setAttribute('aria-pressed',on)}if(v!==ver){ver=v;Q=V[v].q;sc.classList.toggle('v2',v===2);[...sc.querySelectorAll('img')].slice(0,3).forEach((m,i)=>m.src='assets/new/'+V[v].im[i]+'.webp')}type();requestAnimationFrame(type);if(v===2)Promise.all(['700 40px SignScript','700 40px SignSerif'].map(f=>document.fonts?.load(f,'Villa 67'))).then(type)};
+$('mSeg').onclick=e=>{const b=e.target.closest('button');if(b){pick(+b.dataset.v);sw2(true)}};for(const b of document.querySelectorAll('[data-design=metal]'))b.addEventListener('click',()=>pick(+b.dataset.v||1));
 pw.onclick=()=>sw2(!sc.classList.contains('lit'));const mRO=new ResizeObserver(place);mRO.observe(sc);type();document.fonts?.ready.then(type);
 if(!still){sw2(false);const mIO=new IntersectionObserver(e=>{if(e[0].isIntersecting){mIO.disconnect();setTimeout(()=>sw2(true),500)}},{threshold:.45});mIO.observe(sc)}}
 
